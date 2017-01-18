@@ -18,7 +18,11 @@ gQIDAQAB
 
 Alternatively, it can be downloaded [here](TODO).
 
-To ensure the DSJS public key you possess has not been tampered with, you can calculate its fingerprint and compare it to the published public key fingerprints below:
+To ensure the DSJS public key you possess has not been tampered with, you can calculate its fingerprint and compare it to one of the published fingerprints below (ensure you are viewing this page via HTTPS).  The following examples assume you have saved the public key in a file named _public-key.pem_.
 
-* `2048 MD5:b3:ca:c3:76:56:c0:90:5d:84:63:7a:d2:4a:1a:00:fd no comment (RSA)`
-* `2048 SHA256:gpFHhCIVN3ksAR3AErZa1CO5opGMFEYCQJaEcmD4e8w no comment (RSA)`
+* Using OpenSSH
+    * Command: `ssh-keygen -if public-key.pem -m pkcs8 | ssh-keygen -lf -`
+    * Fingerprint: `SHA256:gpFHhCIVN3ksAR3AErZa1CO5opGMFEYCQJaEcmD4e8w`
+* Using OpenSSL
+    * Command: `openssl rsa -pubin -in public-key.pem -outform DER | sha256sum`
+    * Fingerprint: `83743e0ace197180e8bdcb146cf93b0bf3bfb8a6fff493393bb26dbc55bb64f3`
