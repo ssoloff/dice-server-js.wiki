@@ -2,7 +2,7 @@
 
 Certain content in an API response may be signed by DSJS to ensure the integrity of the data.  For example, to reassure a game master that a die roll has not been modified by a player after it was evaluated by DSJS.  Users of DSJS can verify the integrity of the signed content by validating the appropriate signature using the DSJS public key.
 
-The DSJS public key is provided below in PKCS#8 format:
+The DSJS public key is provided below in PKCS#8 PEM-encoded format:
 
 ```
 -----BEGIN PUBLIC KEY-----
