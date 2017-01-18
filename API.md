@@ -16,7 +16,7 @@ gQIDAQAB
 -----END PUBLIC KEY-----
 ```
 
-Alternatively, it can be downloaded [here](TODO).
+Alternatively, it can be downloaded [here](https://raw.githubusercontent.com/ssoloff/dice-server-js/master/tools/heroku/public-key.pem).
 
 To ensure the DSJS public key you possess has not been tampered with, you can calculate its fingerprint and compare it to one of the published fingerprints below (ensure you are viewing this page via HTTPS).  The following examples assume you have saved the public key in a file named _public-key.pem_.
 
