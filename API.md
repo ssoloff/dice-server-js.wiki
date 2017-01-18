@@ -1,0 +1,24 @@
+# Security
+
+Certain content in an API response may be signed by DSJS to ensure the integrity of the data.  For example, to reassure a game master that a die roll has not been modified by a player after it was evaluated by DSJS.  Users of DSJS can verify the integrity of the signed content by validating the appropriate signature using the DSJS public key.
+
+The DSJS public key is provided below in PKCS#8 format:
+
+```
+-----BEGIN PUBLIC KEY-----
+MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAq0jrZE0YAbNzI0yQkkhR
+oRCVulU1/eapA28CpyQks2FPDpjPcvYdsOf5XWhjxo+ALM6uorY4rwOMF3Fv+PFL
+mY6CIVdTTaXcQ0NCkCqu8j8vnFlY2xMSS1qXMjiVbzjY+y5feM9jS98WAnlHY8jD
+CqEzXDNSZZCevsHgdQiVN7DQ48lvqnl9Y2Ymc+RE1Q0BUF3gW9Dz3eIrBQujmR26
+bWT1PlW8weo/DxwoPj2q5cenS2XUPXvld+aYPk8OOnLYEmCPITSbfBDjEe60tc6P
+VZ2Uz27Z400GJew6bBzQiap8+lZkQSTfTZ4AsYevVr6JF4iN+6v01kvWDCipColC
+gQIDAQAB
+-----END PUBLIC KEY-----
+```
+
+Alternatively, it can be downloaded [here](TODO).
+
+To ensure the DSJS public key you possess has not been tampered with, you can calculate its fingerprint and compare it to the published public key fingerprints below:
+
+* `2048 MD5:b3:ca:c3:76:56:c0:90:5d:84:63:7a:d2:4a:1a:00:fd no comment (RSA)`
+* `2048 SHA256:gpFHhCIVN3ksAR3AErZa1CO5opGMFEYCQJaEcmD4e8w no comment (RSA)`
