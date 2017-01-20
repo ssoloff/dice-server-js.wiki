@@ -6,23 +6,23 @@ The DSJS public key is provided below in PKCS#8 PEM-encoded format:
 
 ```
 -----BEGIN PUBLIC KEY-----
-MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAq0jrZE0YAbNzI0yQkkhR
-oRCVulU1/eapA28CpyQks2FPDpjPcvYdsOf5XWhjxo+ALM6uorY4rwOMF3Fv+PFL
-mY6CIVdTTaXcQ0NCkCqu8j8vnFlY2xMSS1qXMjiVbzjY+y5feM9jS98WAnlHY8jD
-CqEzXDNSZZCevsHgdQiVN7DQ48lvqnl9Y2Ymc+RE1Q0BUF3gW9Dz3eIrBQujmR26
-bWT1PlW8weo/DxwoPj2q5cenS2XUPXvld+aYPk8OOnLYEmCPITSbfBDjEe60tc6P
-VZ2Uz27Z400GJew6bBzQiap8+lZkQSTfTZ4AsYevVr6JF4iN+6v01kvWDCipColC
-gQIDAQAB
+MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAx9fDJmxiSzEctbimp+ML
+SB0mBE42ioGsebyclDgovgkMTqcsgPqa2qq/FToxCYODU6YTN0KbJCQvV3qW2Zp6
+2Y2ju0vmdEyC0TDFMAJEdri5GfO111vt3In8XB0yq9q9mPWmRziMgvqpJYnJyRH8
+NIorn1VvloPX0ELSEhbeae5HTGWVpxF8NLU9Epu2NQsLKLrj3PTW6dcJ00jALsjY
+6AQzaS1bfoB44FbP0vMQcQ41TETAjBZpKr7gi3qC4hSF+E/XKhjicrKtJSGECLO/
+0+urhSf7ku5Htio2wT/MlPGxRR1bK2Eoyl9/20N+HQP0BeZh1G8PoS/Y8KyNulrX
+EwIDAQAB
 -----END PUBLIC KEY-----
 ```
 
-Alternatively, it can be downloaded [here](https://raw.githubusercontent.com/ssoloff/dice-server-js/master/tools/heroku/public-key.pem).
+Alternatively, it can be downloaded [here](https://raw.githubusercontent.com/ssoloff/dice-server-js/master/tools/heroku/production/public-key.pem).
 
 To ensure the DSJS public key you possess has not been tampered with, you can calculate its fingerprint and compare it to one of the published fingerprints below (ensure you are viewing this page via HTTPS).  The following examples assume you have saved the public key in a file named _public-key.pem_.
 
 * Using OpenSSH
     * Command: `ssh-keygen -if public-key.pem -m pkcs8 | ssh-keygen -lf -`
-    * Fingerprint: `SHA256:gpFHhCIVN3ksAR3AErZa1CO5opGMFEYCQJaEcmD4e8w`
+    * Fingerprint: `SHA256:KfbqJJFPw+AhpFQZrtaa2cnS27pzQ+VfBowzquB+BK4`
 * Using OpenSSL
     * Command: `openssl rsa -pubin -in public-key.pem -outform DER | sha256sum`
-    * Fingerprint: `83743e0ace197180e8bdcb146cf93b0bf3bfb8a6fff493393bb26dbc55bb64f3`
+    * Fingerprint: `6cff1bf490f0b84cbbd5e1c26990d933746fd4c8318adc037a5584e752032d4e`
