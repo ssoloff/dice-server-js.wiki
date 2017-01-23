@@ -15,15 +15,23 @@ $ git checkout develop
 Bump the package version by running the command:
 
 ```
-$ npm version <type> -m "Bump version to %s"
+$ npm version <type> --no-git-tag-version
 ```
 
-where `<type>` is the version segment to bump (e.g. `major`, `minor`, etc.).
+where `<type>` is the version segment to bump (e.g. `major`, `minor`, etc.).  (Note that we are using `--no-git-tag-version` because we want to ensure that the final merge commit on the `master` branch [see below] is the commit that is tagged with the new version.  Unfortunately, `--no-git-tag-version` suppresses **both** the tag and the commit.  Thus, we must manually commit the version bump [see below].)
 
-Push the new version commit and tag:
+Commit the version bump:
 
 ```
-$ git push && git push --tags
+$ git commit -a -m "Bump version to <#.#.#>"
+```
+
+where `<#.#.#>` is the new version.
+
+Push the version bump commit:
+
+```
+$ git push
 ```
 
 # Release to production
@@ -34,8 +42,22 @@ Ensure you are on the `master` branch:
 $ git checkout master
 ```
 
-Release the new version to production by merging the `develop` branch to `master`:
+Merge the `develop` branch to `master`:
 
 ```
 $ git merge --no-ff develop
+```
+
+Tag the release:
+
+```
+$ git tag v<#.#.#>
+```
+
+where `<#.#.#>` is the new version.
+
+Push the merge commit and tag:
+
+```
+$ git push && git push --tags
 ```
