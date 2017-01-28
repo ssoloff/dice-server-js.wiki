@@ -1,3 +1,68 @@
+# Methods
+
+## evaluate-expression
+
+### Request
+
+* Endpoint: `/api/expression/evaluate`
+* Verb: `POST`
+* Content type: `application/json`
+* Body:
+```
+{
+  "expression": {
+    "text": <expressionText:String>
+  }
+}
+```
+
+### Response
+
+On success (status code 2xx):
+
+* Content type: `application/json`
+* Body:
+```
+{
+  "dieRollResults": <dieRollResults:Array<DieRollResult>>,
+  "expression": {
+    "canonicalText": <expressionCanonicalText:String>,
+    "text": <expressionText:String>,
+  },
+  "expressionResult": {
+    "text": <expressionResultText:String>,
+    "value": <expressionResultValue:Number>
+  },
+  "randomNumberGenerator": {
+    "name": <randomNumberGeneratorName:String>
+  }
+}
+```
+
+On failure (status codes 4xx or 5xx):
+
+* Content type: `application/json`
+* Body:
+```
+{
+  "error": {
+    "message": <errorMessage:String>
+  }
+}
+```
+
+## issue-ticket
+
+(TODO)
+
+## redeem-ticket
+
+(TODO)
+
+## validate-redeemed-ticket
+
+(TODO)
+
 # Security
 
 Certain content in an API response may be signed by DSJS to ensure the integrity of the data.  For example, to reassure a game master that a die roll has not been modified by a player after it was evaluated by DSJS.  Users of DSJS can verify the integrity of the signed content by validating the appropriate signature using the DSJS public key.
