@@ -4,81 +4,26 @@
 
 ### Request
 
-#### Header properties
-
-Name | Value
-:--- | :----
+Property | Value
+:------- | :----
 Endpoint | `/api/expression/evaluate`
 Verb | `POST`
 Content type | `application/json`
-
-#### Body
-
-```
-{
-  "expression": {
-    "text": <expressionText:String!>
-  }
-}
-```
-
-Property | Description
-:------- | :----------
-expressionText | The expression to be evaluated.
+Body | [`EvaluateExpressionRequest`](#evaluateexpressionrequest)
 
 ### Response (success)
 
-#### Header properties
-
-Name | Value
-:--- | :----
+Property | Value
+:------- | :----
 Content type | `application/json`
-
-#### Body
-
-```
-{
-  "dieRollResults": <dieRollResults:DieRollResult[]!>,
-  "expression": {
-    "canonicalText": <expressionCanonicalText:String!>,
-    "text": <expressionText:String!>,
-  },
-  "expressionResult": {
-    "text": <expressionResultText:String!>,
-    "value": <expressionResultValue:Number!>
-  },
-  "randomNumberGenerator": <randomNumberGenerator:RandomNumberGenerator!>
-}
-```
-
-Property | Description
-:------- | :----------
-dieRollResults | An array of `DieRollResult`s. There will be one `DieRollResult` for each die rolled in the expression.
-expressionCanonicalText | The canonical text of the expression specified in the request. The canonical text is created by the server by parsing the expression and then re-formatting it.
-expressionText | The expression text as specified in the request.
-expressionResultText | The expression result text. This text contains the results of all intermediate subexpressions, e.g. die rolls.
-expressionResultValue | The numerical value of evaluating the expression.
-randomNumberGenerator | A `RandomNumberGenerator` object that describes the RNG that was used to generate any random values during expression evaluation (e.g. when rolling dice).
+Body | [`EvaluateExpressionResponse`](#evaluateexpressionresponse)
 
 ### Response (failure)
 
-#### Header properties
-
-Name | Value
-:--- | :----
+Property | Value
+:------- | :----
 Content type | `application/json`
-
-#### Body
-
-```
-{
-  "error": <error:Error!>
-}
-```
-
-Property | Description
-:------- | :----------
-error | An `Error` object that describes why the request could not be fulfilled.
+Body | [`ErrorResponse`](#errorresponse)
 
 ## issue-ticket
 
@@ -110,19 +55,65 @@ Property | Description
 sides | The count of sides the die possesses.
 value | The value of the die roll.
 
-## Error
+## ErrorResponse
 
-An error that occurred while servicing a request.
+A response to a service request in which an error occurred.
 
 ```
 {
-  "message": <message:String!>
+  "error": {
+    "message": <errorMessage:String!>
+  }
 }
 ```
 
 Property | Description
 :------- | :----------
-message | A message describing the error, which is suitable for display to the end user.
+errorMessage | A message describing the error, which is suitable for display to the end user.
+
+## EvaluateExpressionRequest
+
+A request sent to the `evaluate-expression` service.
+
+```
+{
+  "expression": {
+    "text": <expressionText:String!>
+  }
+}
+```
+
+Property | Description
+:------- | :----------
+expressionText | The expression to be evaluated.
+
+## EvaluateExpressionResponse
+
+A response received from the `evaluate-expression` service.
+
+```
+{
+  "dieRollResults": <dieRollResults:DieRollResult[]!>,
+  "expression": {
+    "canonicalText": <expressionCanonicalText:String!>,
+    "text": <expressionText:String!>,
+  },
+  "expressionResult": {
+    "text": <expressionResultText:String!>,
+    "value": <expressionResultValue:Number!>
+  },
+  "randomNumberGenerator": <randomNumberGenerator:RandomNumberGenerator!>
+}
+```
+
+Property | Description
+:------- | :----------
+dieRollResults | An array of [`DieRollResult`](#dierollresult)s. There will be one `DieRollResult` for each die rolled in the expression.
+expressionCanonicalText | The canonical text of the expression specified in the request. The canonical text is created by the server by parsing the expression and then re-formatting it.
+expressionText | The expression text as specified in the request.
+expressionResultText | The expression result text. This text contains the results of all intermediate subexpressions, e.g. die rolls.
+expressionResultValue | The numerical value of evaluating the expression.
+randomNumberGenerator | A [`RandomNumberGenerator`](#randomnumbergenerator) object that describes the RNG that was used to generate any random values during expression evaluation (e.g. when rolling dice).
 
 ## RandomNumberGenerator
 
