@@ -127,7 +127,37 @@ A description of a random number generator.
 
 Property | Description
 :------- | :----------
-name | The random number generator name. The only supported value in production is `uniform`, which indicates a uniform pseudo-random number generator.
+name | The random number generator name. The only supported value in production is `uniform`, which indicates a uniform pseudo-random number generator. Thus, this object will actually be an instance of [`UniformRandomNumberGenerator`](#uniformrandomnumbergenerator).
+
+## UniformRandomNumberGenerator
+
+A description of a uniform random number generator.
+
+```
+{
+  "name": "uniform",
+  "options": <options:UniformRandomNumberGeneratorOptions=>
+}
+```
+
+Property | Description
+:------- | :----------
+name | This property will always have the value `uniform`.
+options | A [`UniformRandomNumberGeneratorOptions`](#uniformrandomnumbergeneratoroptions) object that specifies how to configure the RNG. If not specified, a default set of options are used.
+
+## UniformRandomNumberGeneratorOptions
+
+A set of options used to configure a uniform random number generator.
+
+```
+{
+  "seed": <seed:Number=|Number[]=>
+}
+```
+
+Property | Description
+:------- | :----------
+seed | The seed used to initialize the RNG. Can be either a number or an array of numbers. If not specified, a default seed is used.
 
 # Security
 
