@@ -4,45 +4,74 @@
 
 ### Request
 
-* Endpoint: `/api/expression/evaluate`
-* Verb: `POST`
-* Content type: `application/json`
-* Body:
+#### Header properties
+
+Name | Value
+:--- | :----
+Endpoint | `/api/expression/evaluate`
+Verb | `POST`
+Content type | `application/json`
+
+#### Body
+
 ```
 {
   "expression": {
-    "text": <expressionText:String>
+    "text": <expressionText:String!>
   }
 }
 ```
 
-### Response
+Property | Description
+:------- | :----------
+expressionText | The expression to be evaluated.
 
-On success (status code 2xx):
+### Response (success)
 
-* Content type: `application/json`
-* Body:
+#### Header properties
+
+Name | Value
+:--- | :----
+Content type | `application/json`
+
+#### Body
+
 ```
 {
-  "dieRollResults": <dieRollResults:Array<DieRollResult>>,
+  "dieRollResults": <dieRollResults:DieRollResult[]!>,
   "expression": {
-    "canonicalText": <expressionCanonicalText:String>,
-    "text": <expressionText:String>,
+    "canonicalText": <expressionCanonicalText:String!>,
+    "text": <expressionText:String!>,
   },
   "expressionResult": {
-    "text": <expressionResultText:String>,
-    "value": <expressionResultValue:Number>
+    "text": <expressionResultText:String!>,
+    "value": <expressionResultValue:Number!>
   },
   "randomNumberGenerator": {
-    "name": <randomNumberGeneratorName:String>
+    "name": <randomNumberGeneratorName:String!>
   }
 }
 ```
 
-On failure (status codes 4xx or 5xx):
+Property | Description
+:------- | :----------
+dieRollResults | An array of `DieRollResult`s. There will be one `DieRollResult` for each die rolled in the expression.
+expressionCanonicalText | The canonical text of the expression specified in the request. The canonical text is created by the server by parsing the expression and then re-formatting it.
+expressionText | The expression text as specified in the request.
+expressionResultText | The expression result text. This text contains the results of all intermediate subexpressions, e.g. die rolls.
+expressionResultValue | The numerical value of evaluating the expression.
+randomNumberGeneratorName | The name of the random number generator used to evaluate die rolls.
 
-* Content type: `application/json`
-* Body:
+### Response (failure)
+
+#### Header properties
+
+Name | Value
+:--- | :----
+Content type | `application/json`
+
+#### Body
+
 ```
 {
   "error": {
@@ -50,6 +79,10 @@ On failure (status codes 4xx or 5xx):
   }
 }
 ```
+
+Property | Description
+:------- | :----------
+errorMessage | The error message suitable for display to the end user.
 
 ## issue-ticket
 
