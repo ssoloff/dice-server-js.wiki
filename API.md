@@ -47,9 +47,7 @@ Content type | `application/json`
     "text": <expressionResultText:String!>,
     "value": <expressionResultValue:Number!>
   },
-  "randomNumberGenerator": {
-    "name": <randomNumberGeneratorName:String!>
-  }
+  "randomNumberGenerator": <randomNumberGenerator:RandomNumberGenerator!>
 }
 ```
 
@@ -60,7 +58,7 @@ expressionCanonicalText | The canonical text of the expression specified in the 
 expressionText | The expression text as specified in the request.
 expressionResultText | The expression result text. This text contains the results of all intermediate subexpressions, e.g. die rolls.
 expressionResultValue | The numerical value of evaluating the expression.
-randomNumberGeneratorName | The name of the random number generator used to evaluate die rolls.
+randomNumberGenerator | A `RandomNumberGenerator` object that describes the RNG that was used to generate any random values during expression evaluation (e.g. when rolling dice).
 
 ### Response (failure)
 
@@ -74,15 +72,13 @@ Content type | `application/json`
 
 ```
 {
-  "error": {
-    "message": <errorMessage:String>
-  }
+  "error": <error:Error!>
 }
 ```
 
 Property | Description
 :------- | :----------
-errorMessage | The error message suitable for display to the end user.
+error | An `Error` object that describes why the request could not be fulfilled.
 
 ## issue-ticket
 
@@ -95,6 +91,52 @@ errorMessage | The error message suitable for display to the end user.
 ## validate-redeemed-ticket
 
 (TODO)
+
+# Types
+
+## DieRollResult
+
+A die roll result.
+
+```
+{
+  "sides": <sides:Number!>,
+  "value": <value:Number!>
+}
+```
+
+Property | Description
+:------- | :----------
+sides | The count of sides the die possesses.
+value | The value of the die roll.
+
+## Error
+
+An error that occurred while servicing a request.
+
+```
+{
+  "message": <message:String!>
+}
+```
+
+Property | Description
+:------- | :----------
+message | A message describing the error, which is suitable for display to the end user.
+
+## RandomNumberGenerator
+
+A description of a random number generator.
+
+```
+{
+  "name": <name:String!>
+}
+```
+
+Property | Description
+:------- | :----------
+name | The random number generator name. The only supported value in production is `uniform`, which indicates a uniform pseudo-random number generator.
 
 # Security
 
