@@ -52,7 +52,28 @@ Body | [`ErrorResponse`](#errorresponse)
 
 ## redeem-ticket
 
-(TODO)
+### Request
+
+Property | Value
+:------- | :----
+Endpoint | `/api/ticket/redeem`
+Method | `POST`
+Content type | `application/json`
+Body | [`RedeemTicketRequest`](#redeemticketrequest)
+
+### Response (success)
+
+Property | Value
+:------- | :----
+Content type | `application/json`
+Body | [`RedeemTicketResponse`](#redeemticketresponse)
+
+### Response (failure)
+
+Property | Value
+:------- | :----
+Content type | `application/json`
+Body | [`ErrorResponse`](#errorresponse)
 
 ## validate-redeemed-ticket
 
@@ -191,6 +212,36 @@ A description of a random number generator.
 Property | Description
 :------- | :----------
 name | The random number generator name. The only supported value in production is `uniform`, which indicates a uniform pseudo-random number generator. Thus, this object will actually be an instance of [`UniformRandomNumberGenerator`](#uniformrandomnumbergenerator).
+
+## RedeemTicketRequest
+
+A request sent to the `redeem-ticket` service. This object is identical to the [`IssueTicketResponse`](#issueticketresponse) object. The response body received from the `issue-ticket` service is intended to be sent unmodified as the request body to the `redeem-ticket` service.
+
+## RedeemTicketResponse
+
+A response received from the `redeem-ticket` service.
+
+```
+{
+  "redeemedTicket": {
+    "content": {
+      "description": <description:String!>,
+      "evaluateExpressionResponseBody": <evaluateExpressionResponseBody:EvaluateExpressionResponse!>,
+      "id": <id:String!>,
+      "validateUrl": <redeemUrl:String!>
+    },
+    "signature": <signature:Signature!>
+  }
+}
+```
+
+Property | Description
+:------- | :----------
+description | The ticket description specified by the requester.
+evaluateExpressionResponseBody | The [`EvaluateExpressionResponse`](#evaluateexpressionresponse) object that contains the result of evaluating the expression specified in the ticket.
+id | The ticket identifier.
+validateUrl | The URL at which the redeemed ticket must be validated.
+signature | A [`Signature`](#signature) that can be used to confirm the validity of the redeemed ticket.
 
 ## Signature
 
