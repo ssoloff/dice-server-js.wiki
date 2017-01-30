@@ -27,7 +27,28 @@ Body | [`ErrorResponse`](#errorresponse)
 
 ## issue-ticket
 
-(TODO)
+### Request
+
+Property | Value
+:------- | :----
+Endpoint | `/api/ticket/issue`
+Method | `POST`
+Content type | `application/json`
+Body | [`IssueTicketRequest`](#issueticketrequest)
+
+### Response (success)
+
+Property | Value
+:------- | :----
+Content type | `application/json`
+Body | [`IssueTicketResponse`](#issueticketresponse)
+
+### Response (failure)
+
+Property | Value
+:------- | :----
+Content type | `application/json`
+Body | [`ErrorResponse`](#errorresponse)
 
 ## redeem-ticket
 
@@ -115,6 +136,48 @@ expressionResultText | The expression result text. This text contains the result
 expressionResultValue | The numerical value of evaluating the expression.
 randomNumberGenerator | A [`RandomNumberGenerator`](#randomnumbergenerator) object that describes the RNG that was used to generate any random values during expression evaluation (e.g. when rolling dice).
 
+## IssueTicketRequest
+
+A request sent to the `issue-ticket` service.
+
+```
+{
+  "description": <description:String!>,
+  "evaluateExpressionRequestBody": <evaluateExpressionRequestBody:EvaluateExpressionRequest!>
+}
+```
+
+Property | Description
+:------- | :----------
+description | Describes the purpose of the ticket (e.g. John's attack roll).
+evaluateExpressionRequestBody | An [`EvaluateExpressionRequest`](#evaluateexpressionrequest) object that describes the expression to evaluate when the ticket is redeemed.
+
+## IssueTicketResponse
+
+A response received from the `issue-ticket` service.
+
+```
+{
+  "ticket": {
+    "content": {
+      "description": <description:String!>,
+      "evaluateExpressionRequestBody": <evaluateExpressionRequestBody:EvaluateExpressionRequest!>,
+      "id": <id:String!>,
+      "redeemUrl": <redeemUrl:String!>
+    },
+    "signature": <signature:Signature!>
+  }
+}
+```
+
+Property | Description
+:------- | :----------
+description | The ticket description specified in the request.
+evaluateExpressionRequestBody | The [`EvaluateExpressionRequest`](#evaluateexpressionrequest) object specified in the request.
+id | The ticket identifier.
+redeemUrl | The URL at which the ticket must be redeemed.
+signature | A [`Signature`](#signature) that can be used to confirm the validity of the ticket.
+
 ## RandomNumberGenerator
 
 A description of a random number generator.
@@ -128,6 +191,10 @@ A description of a random number generator.
 Property | Description
 :------- | :----------
 name | The random number generator name. The only supported value in production is `uniform`, which indicates a uniform pseudo-random number generator. Thus, this object will actually be an instance of [`UniformRandomNumberGenerator`](#uniformrandomnumbergenerator).
+
+## Signature
+
+A detached JSON web signature that can be used to validate sibling content. See the [security](https://github.com/ssoloff/dice-server-js/blob/develop/src/server/util/security.js) module for details on the structure of a detached JSON web signature, including how to validate the signature.
 
 ## UniformRandomNumberGenerator
 
