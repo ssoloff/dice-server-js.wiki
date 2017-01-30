@@ -1,4 +1,4 @@
-# Methods
+# Services
 
 ## evaluate-expression
 
@@ -7,7 +7,7 @@
 Property | Value
 :------- | :----
 Endpoint | `/api/expression/evaluate`
-Verb | `POST`
+Method | `POST`
 Content type | `application/json`
 Body | [`EvaluateExpressionRequest`](#evaluateexpressionrequest)
 
