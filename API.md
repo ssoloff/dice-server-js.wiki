@@ -77,7 +77,28 @@ Body | [`ErrorResponse`](#errorresponse)
 
 ## validate-redeemed-ticket
 
-(TODO)
+### Request
+
+Property | Value
+:------- | :----
+Endpoint | `/api/ticket/validate-redeemed`
+Method | `POST`
+Content type | `application/json`
+Body | [`ValidateRedeemedTicketRequest`](#validateredeemedticketrequest)
+
+### Response (success)
+
+Property | Value
+:------- | :----
+Content type | `application/json`
+Body | [`ValidateRedeemedTicketResponse`](#validateredeemedticketresponse)
+
+### Response (failure)
+
+Property | Value
+:------- | :----
+Content type | `application/json`
+Body | [`ErrorResponse`](#errorresponse)
 
 # Types
 
@@ -276,6 +297,19 @@ A set of options used to configure a uniform random number generator.
 Property | Description
 :------- | :----------
 seed | The seed used to initialize the RNG. Can be either a number or an array of numbers. If not specified, a default seed is used.
+
+## ValidateRedeemedTicketRequest
+
+A request sent to the `validate-redeemed-ticket` service. This object is identical to the [`RedeemTicketResponse`](#redeemticketresponse) object. The response body received from the `redeem-ticket` service is intended to be sent unmodified as the request body to the `validate-redeemed-ticket` service.
+
+## ValidateRedeemedTicketResponse
+
+A response received from the `validate-redeemed-ticket` service.
+
+```
+{
+}
+```
 
 # Security
 
