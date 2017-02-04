@@ -319,17 +319,21 @@ The DSJS public keys are provided below in PKCS#8 PEM-encoded format.  To ensure
 
 ## Public keys
 
-Production | &nbsp; | &nbsp;
-:--- | --- | ---
-Public key | <pre>-----BEGIN PUBLIC KEY-----&#10;MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAx9fDJmxiSzEctbimp+ML&#10;SB0mBE42ioGsebyclDgovgkMTqcsgPqa2qq/FToxCYODU6YTN0KbJCQvV3qW2Zp6&#10;2Y2ju0vmdEyC0TDFMAJEdri5GfO111vt3In8XB0yq9q9mPWmRziMgvqpJYnJyRH8&#10;NIorn1VvloPX0ELSEhbeae5HTGWVpxF8NLU9Epu2NQsLKLrj3PTW6dcJ00jALsjY&#10;6AQzaS1bfoB44FbP0vMQcQ41TETAjBZpKr7gi3qC4hSF+E/XKhjicrKtJSGECLO/&#10;0+urhSf7ku5Htio2wT/MlPGxRR1bK2Eoyl9/20N+HQP0BeZh1G8PoS/Y8KyNulrX&#10;EwIDAQAB&#10;-----END PUBLIC KEY-----</pre> | [Download](https://raw.githubusercontent.com/ssoloff/dice-server-js/master/tools/heroku/production/public-key.pem)
-Fingerprint (OpenSSH) | `SHA256:KfbqJJFPw+AhpFQZrtaa2cnS27pzQ+VfBowzquB+BK4` | &nbsp;
-Fingerprint (OpenSSL) | `6cff1bf490f0b84cbbd5e1c26990d933746fd4c8318adc037a5584e752032d4e` | &nbsp;
+### Production
 
-Staging | &nbsp; | &nbsp;
-:--- | --- | ---
-Public key | <pre>-----BEGIN PUBLIC KEY-----&#10;MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA1mGErgb4Vyp6e2263m7g&#10;IhbDUjlqrpv+sM24SAVrkPb1uw66F4qfWzQfmZTnd0mvaet5KZTT9BWYXnNhJTDQ&#10;don/KFrcUqA6bO2bOJdiMPZ62c+CB8EgLMI5gaSnU4FT9C6onsGndIq5dp7+pZMJ&#10;PPx6jQN3w6+WlFxNovDc6G+pje+hIFlgDtwt386uZO75Acg/fQB4qiGFFZ51Z+ip&#10;4+tVkCxD8DKVW2c5ny3wta+GvReMfqH8Imn7x+psUKeYc3736D/fpXd9JN98Y+F9&#10;wxZmhANFu5bQqbdxldIviN833mC8f/qXuID1vbTAcX+t6hcXeR2UYEjHz6TMK8vx&#10;zQIDAQAB&#10;-----END PUBLIC KEY-----</pre> | [Download](https://raw.githubusercontent.com/ssoloff/dice-server-js/develop/tools/heroku/staging/public-key.pem)
-Fingerprint (OpenSSH) | `SHA256:fXOnLHdpLSTThpnPD+RABj7rdKQAbpt87l4iucAkfos` | &nbsp;
-Fingerprint (OpenSSL) | `6e580163ae9d7b39667358dda152c9e6fc91dd2ae922d8221c13f46ae6cea407` | &nbsp;
+&nbsp; | &nbsp;
+--- | ---
+Public key | <pre>-----BEGIN PUBLIC KEY-----&#10;MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAx9fDJmxiSzEctbimp+ML&#10;SB0mBE42ioGsebyclDgovgkMTqcsgPqa2qq/FToxCYODU6YTN0KbJCQvV3qW2Zp6&#10;2Y2ju0vmdEyC0TDFMAJEdri5GfO111vt3In8XB0yq9q9mPWmRziMgvqpJYnJyRH8&#10;NIorn1VvloPX0ELSEhbeae5HTGWVpxF8NLU9Epu2NQsLKLrj3PTW6dcJ00jALsjY&#10;6AQzaS1bfoB44FbP0vMQcQ41TETAjBZpKr7gi3qC4hSF+E/XKhjicrKtJSGECLO/&#10;0+urhSf7ku5Htio2wT/MlPGxRR1bK2Eoyl9/20N+HQP0BeZh1G8PoS/Y8KyNulrX&#10;EwIDAQAB&#10;-----END PUBLIC KEY-----</pre>[Download](https://raw.githubusercontent.com/ssoloff/dice-server-js/master/tools/heroku/production/public-key.pem)
+Fingerprint (OpenSSH) | `SHA256:KfbqJJFPw+AhpFQZrtaa2cnS27pzQ+VfBowzquB+BK4`
+Fingerprint (OpenSSL) | `6cff1bf490f0b84cbbd5e1c26990d933746fd4c8318adc037a5584e752032d4e`
+
+### Staging
+
+&nbsp; | &nbsp;
+--- | ---
+Public key | <pre>-----BEGIN PUBLIC KEY-----&#10;MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA1mGErgb4Vyp6e2263m7g&#10;IhbDUjlqrpv+sM24SAVrkPb1uw66F4qfWzQfmZTnd0mvaet5KZTT9BWYXnNhJTDQ&#10;don/KFrcUqA6bO2bOJdiMPZ62c+CB8EgLMI5gaSnU4FT9C6onsGndIq5dp7+pZMJ&#10;PPx6jQN3w6+WlFxNovDc6G+pje+hIFlgDtwt386uZO75Acg/fQB4qiGFFZ51Z+ip&#10;4+tVkCxD8DKVW2c5ny3wta+GvReMfqH8Imn7x+psUKeYc3736D/fpXd9JN98Y+F9&#10;wxZmhANFu5bQqbdxldIviN833mC8f/qXuID1vbTAcX+t6hcXeR2UYEjHz6TMK8vx&#10;zQIDAQAB&#10;-----END PUBLIC KEY-----</pre>[Download](https://raw.githubusercontent.com/ssoloff/dice-server-js/develop/tools/heroku/staging/public-key.pem)
+Fingerprint (OpenSSH) | `SHA256:fXOnLHdpLSTThpnPD+RABj7rdKQAbpt87l4iucAkfos`
+Fingerprint (OpenSSL) | `6e580163ae9d7b39667358dda152c9e6fc91dd2ae922d8221c13f46ae6cea407`
 
 ## Calculating public key fingerprints
 
