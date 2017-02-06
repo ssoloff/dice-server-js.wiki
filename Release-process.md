@@ -23,7 +23,7 @@ where `<type>` is the version segment to bump (e.g. `major`, `minor`, etc.).  (N
 Commit the version bump:
 
 ```
-$ git commit -a -m "Bump version to <#.#.#>"
+$ git commit -am "Bump version to <#.#.#>"
 ```
 
 where `<#.#.#>` is the new version.
