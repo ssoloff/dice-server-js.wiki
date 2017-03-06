@@ -331,7 +331,7 @@ Fingerprint (OpenSSL) | `6cff1bf490f0b84cbbd5e1c26990d933746fd4c8318adc037a5584e
 
 &nbsp; | &nbsp;
 --- | ---
-Public key | <pre>-----BEGIN PUBLIC KEY-----&#10;MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA1mGErgb4Vyp6e2263m7g&#10;IhbDUjlqrpv+sM24SAVrkPb1uw66F4qfWzQfmZTnd0mvaet5KZTT9BWYXnNhJTDQ&#10;don/KFrcUqA6bO2bOJdiMPZ62c+CB8EgLMI5gaSnU4FT9C6onsGndIq5dp7+pZMJ&#10;PPx6jQN3w6+WlFxNovDc6G+pje+hIFlgDtwt386uZO75Acg/fQB4qiGFFZ51Z+ip&#10;4+tVkCxD8DKVW2c5ny3wta+GvReMfqH8Imn7x+psUKeYc3736D/fpXd9JN98Y+F9&#10;wxZmhANFu5bQqbdxldIviN833mC8f/qXuID1vbTAcX+t6hcXeR2UYEjHz6TMK8vx&#10;zQIDAQAB&#10;-----END PUBLIC KEY-----</pre>[Download](https://raw.githubusercontent.com/ssoloff/dice-server-js/develop/tools/heroku/staging/public-key.pem)
+Public key | <pre>-----BEGIN PUBLIC KEY-----&#10;MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA1mGErgb4Vyp6e2263m7g&#10;IhbDUjlqrpv+sM24SAVrkPb1uw66F4qfWzQfmZTnd0mvaet5KZTT9BWYXnNhJTDQ&#10;don/KFrcUqA6bO2bOJdiMPZ62c+CB8EgLMI5gaSnU4FT9C6onsGndIq5dp7+pZMJ&#10;PPx6jQN3w6+WlFxNovDc6G+pje+hIFlgDtwt386uZO75Acg/fQB4qiGFFZ51Z+ip&#10;4+tVkCxD8DKVW2c5ny3wta+GvReMfqH8Imn7x+psUKeYc3736D/fpXd9JN98Y+F9&#10;wxZmhANFu5bQqbdxldIviN833mC8f/qXuID1vbTAcX+t6hcXeR2UYEjHz6TMK8vx&#10;zQIDAQAB&#10;-----END PUBLIC KEY-----</pre>[Download](https://raw.githubusercontent.com/ssoloff/dice-server-js/develop/build/heroku/staging/public-key.pem)
 Fingerprint (OpenSSH) | `SHA256:fXOnLHdpLSTThpnPD+RABj7rdKQAbpt87l4iucAkfos`
 Fingerprint (OpenSSL) | `6e580163ae9d7b39667358dda152c9e6fc91dd2ae922d8221c13f46ae6cea407`
 
