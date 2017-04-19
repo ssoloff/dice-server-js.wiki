@@ -6,6 +6,12 @@ Complete user acceptance testing in the staging environment before releasing to 
 
 # Update change log
 
+Ensure you are on the `develop` branch:
+
+```
+$ git checkout develop
+```
+
 Update the change log, if necessary.  If updates are made, the commit message
 
 ```
@@ -15,12 +21,6 @@ Prepare for #.#.# release
 is recommended, where `#.#.#` is the version to be released (i.e. the package version after bumping; see next step).
 
 # Bump version
-
-Ensure you are on the `develop` branch:
-
-```
-$ git checkout develop
-```
 
 Bump the package version by running the command:
 
