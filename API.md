@@ -323,7 +323,7 @@ The DSJS public keys are provided below in PKCS#8 PEM-encoded format.  To ensure
 
 &nbsp; | &nbsp;
 --- | ---
-Public key | <pre>-----BEGIN PUBLIC KEY-----&#10;MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAx9fDJmxiSzEctbimp+ML&#10;SB0mBE42ioGsebyclDgovgkMTqcsgPqa2qq/FToxCYODU6YTN0KbJCQvV3qW2Zp6&#10;2Y2ju0vmdEyC0TDFMAJEdri5GfO111vt3In8XB0yq9q9mPWmRziMgvqpJYnJyRH8&#10;NIorn1VvloPX0ELSEhbeae5HTGWVpxF8NLU9Epu2NQsLKLrj3PTW6dcJ00jALsjY&#10;6AQzaS1bfoB44FbP0vMQcQ41TETAjBZpKr7gi3qC4hSF+E/XKhjicrKtJSGECLO/&#10;0+urhSf7ku5Htio2wT/MlPGxRR1bK2Eoyl9/20N+HQP0BeZh1G8PoS/Y8KyNulrX&#10;EwIDAQAB&#10;-----END PUBLIC KEY-----</pre>[Download](https://raw.githubusercontent.com/ssoloff/dice-server-js/master/tools/heroku/production/public-key.pem)
+Public key | <pre>-----BEGIN PUBLIC KEY-----&#10;MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAx9fDJmxiSzEctbimp+ML&#10;SB0mBE42ioGsebyclDgovgkMTqcsgPqa2qq/FToxCYODU6YTN0KbJCQvV3qW2Zp6&#10;2Y2ju0vmdEyC0TDFMAJEdri5GfO111vt3In8XB0yq9q9mPWmRziMgvqpJYnJyRH8&#10;NIorn1VvloPX0ELSEhbeae5HTGWVpxF8NLU9Epu2NQsLKLrj3PTW6dcJ00jALsjY&#10;6AQzaS1bfoB44FbP0vMQcQ41TETAjBZpKr7gi3qC4hSF+E/XKhjicrKtJSGECLO/&#10;0+urhSf7ku5Htio2wT/MlPGxRR1bK2Eoyl9/20N+HQP0BeZh1G8PoS/Y8KyNulrX&#10;EwIDAQAB&#10;-----END PUBLIC KEY-----</pre>[Download](https://raw.githubusercontent.com/ssoloff/dice-server-js/master/build/heroku/production/public-key.pem)
 Fingerprint (OpenSSH) | `SHA256:KfbqJJFPw+AhpFQZrtaa2cnS27pzQ+VfBowzquB+BK4`
 Fingerprint (OpenSSL) | `6cff1bf490f0b84cbbd5e1c26990d933746fd4c8318adc037a5584e752032d4e`
 
