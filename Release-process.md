@@ -4,6 +4,16 @@ The following steps should be executed when ready to release a new version to pr
 
 Complete user acceptance testing in the staging environment before releasing to production.
 
+# Update change log
+
+Update the change log, if necessary.  If updates are made, the commit message
+
+```
+Prepare for #.#.# release
+```
+
+is recommended, where `#.#.#` is the version to be released (i.e. the package version after bumping; see next step).
+
 # Bump version
 
 Ensure you are on the `develop` branch:
