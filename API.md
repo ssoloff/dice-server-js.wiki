@@ -341,5 +341,5 @@ Instructions for calculating the public key fingerprint are given below (the exa
 
 Tool | Command
 :--- | :---
-OpenSSH | `ssh-keygen -if public-key.pem -m pkcs8 | ssh-keygen -lf -`
-OpenSSL | `openssl rsa -pubin -in public-key.pem -outform DER | sha256sum`
+OpenSSH | `ssh-keygen -if public-key.pem -m pkcs8 \| ssh-keygen -lf -`
+OpenSSL | `openssl rsa -pubin -in public-key.pem -outform DER \| sha256sum`
